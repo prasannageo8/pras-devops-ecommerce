@@ -48,9 +48,7 @@ DevOps Team
 
 
 
-\## Deployment Strategy
 
+## Deployment Strategy
 
-
-Deployment will be performed using Kubernetes.
-
+Deployment will be performed using Docker containers.

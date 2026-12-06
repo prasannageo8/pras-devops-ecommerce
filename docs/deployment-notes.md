@@ -46,3 +46,11 @@ Development
 
 DevOps Team
 
+
+
+\## Deployment Strategy
+
+
+
+Deployment will be performed using Kubernetes.
+

@@ -28,6 +28,20 @@ Development
 
 
 
+\## Deployment Prerequisites
+
+
+
+\- Java installed
+
+\- Maven configured
+
+\- Docker installed
+
+\- Git repository accessible
+
+
+
 \## Maintained By
 
 DevOps Team
